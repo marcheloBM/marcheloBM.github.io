@@ -5,14 +5,15 @@
 https://marchelobm.github.io/Home/
 
 #Web Para información
-https://marchelobm.github.io/Info/
+https://marchelobm.github.io/InfoWEB/
 
 #PS3
+https://marchelobm.github.io/PS3/Home.html
 https://marchelobm.github.io/PS3/PS3.html
 
 #PS4
 https://marchelobm.github.io/PS4/PS4.html
-https://marchelobm.github.io/PS4/Home.html
+https://marchelobm.github.io/PS4/index.html
 
 #PSVita
 https://marchelobm.github.io/PSVita/Home.html
