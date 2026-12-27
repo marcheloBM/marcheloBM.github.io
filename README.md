@@ -35,34 +35,16 @@
 
 ```text
 marcheloBM.github.io/
-|-- index.html          # Portada y tarjetas
+|-- index.html          # Redireccionamiento
+|-- Home.html           # Portada y tarjetas
 |-- css/
 |   `-- style.css       # Estilos y animaciones
 |-- js/
 |   `-- main.js         # Comportamiento del menu movil
 |-- img/                # Imagenes de las tarjetas
+|-- imagenes/           # Imagenes para la base de SEO
 `-- README.md           # Documentacion del repositorio
 ```
-
-## Uso local
-
-1. Descarga o clona el repositorio.
-2. Conserva la estructura de carpetas.
-3. Abre `index.html` en tu navegador.
-4. Para modificar la apariencia, edita `css/style.css`.
-5. Para cambiar las tarjetas y enlaces, edita `index.html`.
-6. Para ajustar la interaccion del menu, edita `js/main.js`.
-
-## Imagenes
-
-Guarda las imagenes de las tarjetas dentro de `img/` y comprueba que sus nombres coincidan exactamente con las rutas usadas en `index.html`, incluidas mayusculas y extensiones.
-
-## Mantenimiento
-
-- Anade nuevas tarjetas en `index.html` siguiendo la estructura existente.
-- Actualiza los enlaces de cada proyecto cuando cambien.
-- Manten los estilos comunes en `css/style.css`.
-- Revisa el funcionamiento del menu tanto en escritorio como en movil.
 
 ## Estado del proyecto
 
