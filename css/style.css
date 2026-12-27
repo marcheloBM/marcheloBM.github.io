@@ -97,15 +97,18 @@ html { scroll-behavior: smooth; scroll-padding-top: 85px; }
 .nav-links a { color: #d1d5db; text-decoration: none; border-radius: 8px; padding: 9px 10px; font-size: .9rem; }
 .nav-links a:hover, .nav-links a:focus-visible { color: white; background: #2563eb; }
 .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid #64748b; border-radius: 8px; background: transparent; cursor: pointer; align-items: center; justify-content: center; flex-direction: column; gap: 5px; }
-.menu-toggle span { display: block; width: 21px; height: 2px; background: white; border-radius: 2px; }
+.menu-toggle span { display: block; width: 21px; height: 2px; background: white; border-radius: 2px; transition: transform .28s ease, opacity .2s ease; }
+.menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(7px) rotate(45deg); }
+.menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-7px) rotate(-45deg); }
 .menu-toggle:focus-visible, .nav-brand:focus-visible { outline: 2px solid #93c5fd; outline-offset: 3px; }
 @media (max-width: 850px) {
     .nav-inner { flex-wrap: wrap; }
     .menu-toggle { display: flex; margin-left: auto; }
-    .nav-links { display: none; flex-basis: 100%; flex-direction: column; align-items: stretch; gap: 3px; padding: 6px 0 10px; }
-    .nav-links.is-open { display: flex; }
+    .nav-links { display: flex; flex-basis: 100%; flex-direction: column; align-items: stretch; gap: 3px; padding: 0; max-height: 0; opacity: 0; visibility: hidden; overflow: hidden; transform: translateY(-10px); pointer-events: none; transition: max-height .35s ease, opacity .25s ease, transform .35s ease, visibility 0s linear .35s, padding .35s ease; }
+    .nav-links.is-open { max-height: 540px; opacity: 1; visibility: visible; padding: 6px 0 10px; transform: translateY(0); pointer-events: auto; transition: max-height .35s ease, opacity .25s ease, transform .35s ease, visibility 0s; }
     .nav-links a { padding: 12px 14px; }
     header { padding: 45px 20px; }
     header h1 { font-size: 2.3rem; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .nav-links, .menu-toggle span { transition: none !important; } }

@@ -18,8 +18,3 @@ https://marchelobm.github.io/PS4/index.html
 #PSVita
 https://marchelobm.github.io/PSVita/Home.html
 https://marchelobm.github.io/PSVita/PSVita.html
-
-#Pagina con BD
-http://marchelobm.kesug.com/Home/login.php
-	fue eliminado
-https://marchebm.000webhostapp.com/
