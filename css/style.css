@@ -87,3 +87,25 @@ footer{
     padding:40px;
     color:#9ca3af;
 }
+
+/* Navegación responsive */
+html { scroll-behavior: smooth; scroll-padding-top: 85px; }
+.site-nav { position: sticky; top: 0; z-index: 100; background: #172235; border-bottom: 1px solid #374151; }
+.nav-inner { max-width: 1200px; margin: auto; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+.nav-brand { color: white; font-weight: bold; font-size: 1.2rem; text-decoration: none; white-space: nowrap; }
+.nav-links { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+.nav-links a { color: #d1d5db; text-decoration: none; border-radius: 8px; padding: 9px 10px; font-size: .9rem; }
+.nav-links a:hover, .nav-links a:focus-visible { color: white; background: #2563eb; }
+.menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid #64748b; border-radius: 8px; background: transparent; cursor: pointer; align-items: center; justify-content: center; flex-direction: column; gap: 5px; }
+.menu-toggle span { display: block; width: 21px; height: 2px; background: white; border-radius: 2px; }
+.menu-toggle:focus-visible, .nav-brand:focus-visible { outline: 2px solid #93c5fd; outline-offset: 3px; }
+@media (max-width: 850px) {
+    .nav-inner { flex-wrap: wrap; }
+    .menu-toggle { display: flex; margin-left: auto; }
+    .nav-links { display: none; flex-basis: 100%; flex-direction: column; align-items: stretch; gap: 3px; padding: 6px 0 10px; }
+    .nav-links.is-open { display: flex; }
+    .nav-links a { padding: 12px 14px; }
+    header { padding: 45px 20px; }
+    header h1 { font-size: 2.3rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
