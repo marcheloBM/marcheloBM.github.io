@@ -1,73 +1,73 @@
 [![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/marcheloBM?cardType=github&theme=github-dark&fontFamily=&preferLogin=true)](https://git.io/awesome-stats-card)
 
-# 馃寪 MarcheloBM | Portal de recursos y documentaci贸n
+# MarcheloBM | Portal de recursos y documentacion
 
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Sitio%20web-222?logo=github)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
-**MarcheloBM** es un portal que re煤ne accesos a proyectos, gu铆as y recursos relacionados con consolas PlayStation, programas para PC e informaci贸n tecnol贸gica.
+**MarcheloBM** es un portal que reune accesos a proyectos, guias y recursos relacionados con consolas PlayStation, programas para PC e informacion tecnologica.
 
-馃敆 **[Visitar la web](https://marcheloBM.github.io/)**
+**[Visitar la web](https://marchelobm.github.io/)**
 
-## 馃摎 Secciones
+## Secciones
 
-- **馃幃 Consolas:** acceso al proyecto de aplicaciones, herramientas y tutoriales para consolas.
-- **馃捇 Programas:** recursos y utilidades para PC, organizados por categor铆as.
-- **馃寪 InfoWEB:** informaci贸n y recursos tecnol贸gicos.
-- **馃幃 PS4:** secci贸n dedicada a PlayStation 4, con contenido en desarrollo.
-- **馃幃 PS3:** acceso al contenido relacionado con PlayStation 3.
-- **馃幃 PS Vita:** recursos y gu铆as para PlayStation Vita.
-- **馃毀 Pr贸ximamente:** espacio reservado para futuros proyectos.
+- **Consolas:** acceso al proyecto de aplicaciones, herramientas y tutoriales para consolas.
+- **Programas:** recursos y utilidades para PC, organizados por categorias.
+- **InfoWEB:** informacion y recursos tecnologicos.
+- **PS4:** seccion dedicada a PlayStation 4, con contenido en desarrollo.
+- **PS3:** acceso al contenido relacionado con PlayStation 3.
+- **PS Vita:** recursos y guias para PlayStation Vita.
+- **Proximamente:** espacio reservado para futuros proyectos.
 
 > Algunas secciones pueden encontrarse en desarrollo. Consulta las tarjetas de la portada para acceder a los enlaces disponibles.
 
-## 鉁?Caracter铆sticas
+## Caracteristicas
 
-- Dise帽o oscuro y adaptable a m贸viles, tabletas y ordenadores.
-- Tarjetas de navegaci贸n con im谩genes y enlaces a los proyectos.
-- Men煤 responsive con bot贸n hamburguesa y animaci贸n de apertura y cierre.
-- C贸digo separado en HTML, CSS y JavaScript para facilitar el mantenimiento.
-- Publicaci贸n mediante GitHub Pages.
+- Diseno oscuro y adaptable a moviles, tabletas y ordenadores.
+- Tarjetas de navegacion con imagenes y enlaces a los proyectos.
+- Menu responsive con boton hamburguesa y animacion de apertura y cierre.
+- Codigo separado en HTML, CSS y JavaScript para facilitar el mantenimiento.
+- Publicacion mediante GitHub Pages.
 
-## 馃搧 Estructura del proyecto
+## Estructura del proyecto
 
 ```text
-MarcheloBM.github.io/
-鈹溾攢鈹€ index.html          # Portada y tarjetas
-鈹溾攢鈹€ css/
-鈹?  鈹斺攢鈹€ style.css       # Estilos y animaciones
-鈹溾攢鈹€ js/
-鈹?  鈹斺攢鈹€ main.js         # Comportamiento del men煤 m贸vil
-鈹溾攢鈹€ img/                # Im谩genes de las tarjetas
-鈹斺攢鈹€ README.md           # Documentaci贸n del repositorio
+marcheloBM.github.io/
+|-- index.html          # Portada y tarjetas
+|-- css/
+|   `-- style.css       # Estilos y animaciones
+|-- js/
+|   `-- main.js         # Comportamiento del menu movil
+|-- img/                # Imagenes de las tarjetas
+`-- README.md           # Documentacion del repositorio
 ```
 
-## 馃殌 Uso local
+## Uso local
 
 1. Descarga o clona el repositorio.
 2. Conserva la estructura de carpetas.
 3. Abre `index.html` en tu navegador.
 4. Para modificar la apariencia, edita `css/style.css`.
 5. Para cambiar las tarjetas y enlaces, edita `index.html`.
-6. Para ajustar la interacci贸n del men煤, edita `js/main.js`.
+6. Para ajustar la interaccion del menu, edita `js/main.js`.
 
-## 馃柤锔?Im谩genes
+## Imagenes
 
-Guarda las im谩genes de las tarjetas dentro de `img/` y comprueba que sus nombres coincidan exactamente con las rutas usadas en `index.html` (incluidas may煤sculas y extensiones).
+Guarda las imagenes de las tarjetas dentro de `img/` y comprueba que sus nombres coincidan exactamente con las rutas usadas en `index.html`, incluidas mayusculas y extensiones.
 
-## 馃攧 Mantenimiento
+## Mantenimiento
 
-- A帽ade nuevas tarjetas en `index.html` siguiendo la estructura existente.
+- Anade nuevas tarjetas en `index.html` siguiendo la estructura existente.
 - Actualiza los enlaces de cada proyecto cuando cambien.
-- Mant茅n los estilos comunes en `css/style.css`.
-- Revisa el funcionamiento del men煤 tanto en escritorio como en m贸vil.
+- Manten los estilos comunes en `css/style.css`.
+- Revisa el funcionamiento del menu tanto en escritorio como en movil.
 
-## 馃搶 Estado del proyecto
+## Estado del proyecto
 
-**En desarrollo y actualizaci贸n continua.** La portada sirve como punto de acceso a los distintos proyectos de MarcheloBM, que pueden mantenerse en repositorios independientes.
+**En desarrollo y actualizacion continua.** La portada sirve como punto de acceso a los distintos proyectos de MarcheloBM, que pueden mantenerse en repositorios independientes.
 
 ---
 
-Hecho para organizar y compartir recursos tecnol贸gicos desde **MarcheloBM**.
+Hecho para organizar y compartir recursos tecnologicos desde **MarcheloBM**.
