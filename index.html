@@ -2,51 +2,66 @@
 <html lang="es">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!--FIXME: Todo SEO-->
-    <!-- Título optimizado -->
-    <title>Programas y tutoriales para consolas Sony y PC - MarceloBMPC</title>
-
-    <!-- Meta descripción -->
-    <meta name="description"
-        content="Descarga programas para PS2, PSP, PS3, PSVita, PS4, PC y Android. Tutoriales de instalación y uso paso a paso.">
-
-    <!-- Palabras clave -->
-    <meta name="keywords"
-        content="PS2, PSP, PS3, PSVita, PS4, PC, Android, programas, emuladores, tutoriales, instalación, uso">
-
-    <!-- Autor -->
-    <meta name="author" content="Marcelo BM">
-
-    <!-- Open Graph -->
-    <meta property="og:title" content="Programas y tutoriales para consolas Sony y PC">
-    <meta property="og:description" content="Explora programas y guías para consolas Sony, PC y Android.">
-    <meta property="og:url" content="https://marchelobm.github.io">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="https://marchelobm.github.io/imagenes/preview.jpg">
-
-    <!-- Twitter Cards -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Programas y tutoriales para consolas Sony y PC">
-    <meta name="twitter:description"
-        content="Descarga programas y tutoriales de instalación para PS2, PSP, PS3, PSVita, PS4, PC y Android.">
-    <meta name="twitter:image" content="https://marchelobm.github.io/imagenes/preview.jpg">
-
-    <!-- Marcado estructurado con schema.org -->
-    <script type="application/ld+json">
+<!-- Configuración básica -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+<!-- SEO -->
+<title>MarcheloBM | Programas, Consolas y Tutoriales</title>
+ 
+<meta name="description"
+      content="MarcheloBM: programas, herramientas y tutoriales para PS2, PS3, PS4, PSP, PS Vita y PC. Explora guías, recursos y proyectos tecnológicos.">
+ 
+<meta name="author" content="Marcelo BM">
+ 
+<!-- URL principal -->
+<link rel="canonical" href="https://marchelobm.github.io/">
+ 
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="MarcheloBM">
+ 
+<meta property="og:title"
+      content="MarcheloBM | Programas, Consolas y Tutoriales">
+ 
+<meta property="og:description"
+      content="Explora programas, herramientas, guías y tutoriales para consolas PlayStation y PC.">
+ 
+<meta property="og:url"
+      content="https://marchelobm.github.io/">
+ 
+<meta property="og:image"
+      content="https://marchelobm.github.io/imagenes/preview.jpg">
+ 
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+ 
+<meta name="twitter:title"
+      content="MarcheloBM | Programas y Tutoriales">
+ 
+<meta name="twitter:description"
+      content="Programas, herramientas y tutoriales para consolas PlayStation y PC.">
+ 
+<meta name="twitter:image"
+      content="https://marchelobm.github.io/imagenes/preview.jpg">
+ 
+<!-- Datos estructurados -->
+<script type="application/ld+json">
 {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "MarceloBMPC",
-    "url": "https://marchelobm.github.io",
-    "description": "Programas para consolas Sony (PS2, PSP, PS3, PSVita, PS4), PC y Android, con tutoriales de instalación y uso.",
-    "publisher": {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "MarcheloBM",
+  "url": "https://marchelobm.github.io/",
+  "description": "Portal de programas, herramientas y tutoriales para consolas PlayStation y PC.",
+  "inLanguage": "es",
+  "publisher": {
     "@type": "Person",
     "name": "Marcelo BM"
-    }
+  }
 }
 </script>
+
 <script type="text/javascript">
 			var plataforma = navigator.platform  ;
 			//var ua = navigator.userAgent;
@@ -54,23 +69,24 @@
 			if(plataforma=="PlayStation 3"){
 				//document.write( "Informacion Dispositivo: "+plataforma+" <p />" );
 				//alert("Dispositivo Detectado: "+plataforma);
-				window.location.href ="PS3/index.html";
+				window.location.href ="https://marchelobm.github.io/PS3";
 			}else if(plataforma=="PSP"){
 				//document.write( "Informacion Dispositivo: "+plataforma+" <p />" );
 				//alert("Dispositivo Detectado: "+plataforma);
-				window.location.href ="PSP/index.html";
+				window.location.href ="https://marchelobm.github.io/PSP";
 			}else if(plataforma=="PlayStation Vita"){
 				//document.write( "Informacion Dispositivo: "+plataforma+" <p />" );
 				//alert("Dispositivo Detectado: "+plataforma);
-				window.location.href ="PSVita/index.html";
+				window.location.href ="https://marchelobm.github.io/PSVita";
 			}else if(plataforma=="PlayStation 4"){
 				//alert("Dispositivo Detectado: "+plataforma);
-				window.location.href ="PS4/index.html";
+				window.location.href ="https://marchelobm.github.io/PS4";
 			}else{
 				//document.write( "Informacion Dispositivo: "+plataforma+" <p />" );
 				//alert("Dispositivo Detectado: "+plataforma);
 				//window.location.href ="Mantenedor/index.html";
-				window.location.href ="Home/index.html";
+				//window.location.href ="Home.html";
+                window.location.replace("Home.html");
 				
 			}
 		</script>
@@ -79,10 +95,6 @@
 </head>
 
 <body>
-    <!--TODO:Pagina principal 
-        <script>document.location.href="Home/index.html"</script>-->
-	<!--TODO:Mantenedor
-		<script>document.location.href="Mantenedor/index.html"</script>-->
 	<!--TODO:Mantenedor de prueba
 		<script>document.location.href="mantenedor.html"</script> -->
 </body>
